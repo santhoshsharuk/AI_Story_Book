@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Story Book Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-bg"></div>
+  <main class="layout">
+    <aside class="panel controls">
+      <h1>Story Studio</h1>
+      <p class="sub">Turn one idea into a five-scene visual storybook.</p>
+
+      <label for="keyword">Story Prompt</label>
+      <textarea id="keyword" rows="4" placeholder="magic forest, brave fox, moon village..."></textarea>
+
+      <button id="generateBtn" type="button">Generate Story Book</button>
+      <button id="resetBtn" type="button" class="secondary">Reset</button>
+
+      <div id="status" class="status">Ready to create.</div>
+      <p class="hint">Tip: descriptive prompts produce richer scenes and better image matches.</p>
+    </aside>
+
+    <section class="panel preview">
+      <header class="preview-head">
+        <div>
+          <h2 id="bookTitle">Your Story Book</h2>
+          <p id="bookMeta">No story generated yet.</p>
+        </div>
+      </header>
+
+      <div id="pages" class="pages empty">
+        <div class="empty-state">
+          <h3>Start with a keyword</h3>
+          <p>Generate to see illustrated pages appear here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
